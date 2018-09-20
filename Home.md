@@ -14,16 +14,23 @@
 With the growing use of Cloud systems, there is an increased need to have insight on how these cloud servers are operating. NDetect is designed to give the operator a unique view of the network traffic by presenting it in a circular graph. This allows the user to focus less on the individual packets, and instead visualize trends of connections. 
 
 # 3.0 Description
-### 3.1 Components of the program
+### 3.1 Features
+1. Capture packets from Network cards on the Host System. Configurable to capture only traffic designated to/from host, or all traffic on the network.
+2. Display statistics about the current collection of packets. 
+3. Provide a live stream of the packets being captured. This will show the packet as { Time_Stamp } [Source_IP (Host)]:[Port#] -> [Destination_IP]:[Port]. The {,},:,[, and ] are literals in that display. The source/destination may swap along with the arrow when packets are destined for the host machine.
+4. Display the connections as a graph surrounding the host. This display may be extended to display as other methods.
+
+
+### 3.2 Components of the program
 The application will be a stand-alone executable. The interface of the application will be split between a console window, and the GUI window. 
-### 3.1.1 Console
+### 3.2.1 Console
 The console will hold the statistics of all data collected through packet capture activities. This will include items such as:
 1. Outgoing bandwidth
 2. Incoming bandwidth
 3. Number of packets captured (Total Packets)
 4. Most prominent Protocol (HTTP, FTP, etc...)
 5. More to come..
-### 3.1.2 GUI Window
+### 3.2.2 GUI Window
 The GUI window will be rendered by the GLUT framework. GLUT provides abstract functions to access OpenGL features, such as drawing 2D and 3D objects in a window. This will be used to render our 2D graph of connections. With the framework, it's even possible to render the network graph in 3D, so that features such as zooming and panning are supported with much less code. 
 
 # 4 Requirements
@@ -32,9 +39,23 @@ The GUI window will be rendered by the GLUT framework. GLUT provides abstract fu
 2. 
 
 # 5 Timeline
+Timeline uses week count since the start of the semester
 ### Week 5-6
+1. Ensure prototype is working for all Team Members.
+2. Solidify the GUI framework.
+3. Assign team member roles 
+
+### Week 7-8
 1. 
 
-## Requirements
+### Week 9-10
+
+### Week 11-12
+
+### Week 12-14
+
+### Week 15-16
+
+
 
 
