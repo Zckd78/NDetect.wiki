@@ -33,12 +33,12 @@ The console will hold the statistics of all data collected through packet captur
 ### 3.2.2 GUI Window
 The GUI window will be rendered by the GLUT framework. GLUT provides abstract functions to access OpenGL features, such as drawing 2D and 3D objects in a window. This will be used to render our 2D graph of connections. With the framework, it's even possible to render the network graph in 3D, so that features such as zooming and panning are supported with much less code. 
 
-# 4 Requirements
+# 4.0 Requirements
 ### You will need the following libraries in order to use this product.
 1. [WinPCap](https://www.winpcap.org/)
 2. 
 
-# 5 Timeline
+# 5.0 Timeline
 Timeline uses week count since the start of the semester
 ### Week 5-6
 1. Ensure prototype is working for all Team Members.
