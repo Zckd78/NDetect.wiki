@@ -1,8 +1,8 @@
 # Welcome to the NDetect wiki!
 ## Table of Contents
 1. [Links to other pages](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Home/_edit#1-links)
-2. [Introduction](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Home/_edit#2-introduction)
-3. [Description](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Home/_edit#3-description)
+2. [Introduction](https://github.com/CSCI150Fall18Team5/NDetect/wiki#20-introduction)
+3. [Description](https://github.com/CSCI150Fall18Team5/NDetect/wiki#3-description)
 4. [Requirements](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Home/_edit#4-requirements)
 5. [Timeline](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Home/_edit#5-timeline)
 
