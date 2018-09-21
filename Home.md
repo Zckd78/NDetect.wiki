@@ -31,26 +31,37 @@ The console will hold the statistics of all data collected through packet captur
 4. Most prominent Protocol (HTTP, FTP, etc...)
 5. More to come..
 ### 3.2.2 GUI Window
-The GUI window will be rendered by the GLUT framework. GLUT provides abstract functions to access OpenGL features, such as drawing 2D and 3D objects in a window. This will be used to render our 2D graph of connections. With the framework, it's even possible to render the network graph in 3D, so that features such as zooming and panning are supported with much less code. 
+The GUI window will be rendered by the GLUT framework. GLUT provides abstract functions to access OpenGL features, such as drawing 2D and 3D objects in a window. This will be used to render our 2D graph of connections. With the framework, it's even possible to render the network graph in 3D, so that features such as zooming and panning are supported with fewer lines of code. 
 
 # 4.0 Requirements
 ### You will need the following libraries in order to use this product.
 1. [WinPCap](https://www.winpcap.org/)
-2. 
+2. [GLUT Framework](https://www.opengl.org/resources/libraries/glut/glut_downloads.php)
 
 # 5.0 Timeline
 Timeline uses week count since the start of the semester
 ### Week 5-6
 1. Ensure prototype is working for all Team Members.
-2. Solidify the GUI framework.
+2. Solidify the features and requirements.
 3. Assign team member roles 
+4. Create a GitHub Policy for code changes.
 
 ### Week 7-8
-1. 
+1. Design prototype of our Console output, and possibly GUI.
+2. Begin threading prototyping in separate program.
+3. Have a Sprint planning for bugs and features.
+4. Create a console user interface diagram to use in designing the output.
 
 ### Week 9-10
+1. Begin using DTO's (Data Transfer Objects) from Capture Engine to derive statistics during capture session.
+2. Attempt to integrate threading into project.
+3. Start researching/implementing our GUI interface. Create UI diagrams for requirements.
+4.
 
 ### Week 11-12
+1. Try for feature complete on our Console output at this point.
+2. Continue tuning the GUI
+3. Start
 
 ### Week 12-14
 
