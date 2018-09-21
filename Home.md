@@ -56,17 +56,23 @@ Timeline uses week count since the start of the semester
 1. Begin using DTO's (Data Transfer Objects) from Capture Engine to derive statistics during capture session.
 2. Attempt to integrate threading into project.
 3. Start researching/implementing our GUI interface. Create UI diagrams for requirements.
-4.
 
 ### Week 11-12
 1. Try for feature complete on our Console output at this point.
-2. Continue tuning the GUI
-3. Start
+2. Continue tuning the GUI for better usability.
+3. Start researching the Alerting feature. May require mutex or conditional variable.
+4. Test other networks, other modes. Make a Test Plan.
 
 ### Week 12-14
+1. Bug Fix Sprint, work on fixing any edge cases.
+2. Code Cleanup
+3. Optimizations
 
 ### Week 15-16
-
+1. Prepare Presentation for last week.
+2. Test Test TEST!
+3. Finalize the code, compile for Release. 
+4. Make sure the application can be loaded onto another machine. Make libraries static?
 
 
 
