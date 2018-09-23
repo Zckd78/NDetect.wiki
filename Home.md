@@ -37,6 +37,7 @@ The GUI window will be rendered by the GLUT framework. GLUT provides abstract fu
 ### You will need the following libraries in order to use this product.
 1. [WinPCap](https://www.winpcap.org/)
 2. [GLUT Framework](https://www.opengl.org/resources/libraries/glut/glut_downloads.php)
+3. Thread library
 
 # 5.0 Timeline
 Timeline uses week count since the start of the semester
