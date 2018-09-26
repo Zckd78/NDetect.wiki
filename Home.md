@@ -10,6 +10,7 @@
 1. [Roadmap](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Project-Roadmap)
 2. [Getting WinPCap to work with Visual Studio](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Getting-WinPCap-to-work-with-Visual-Studio)
 3. [UML Diagram](https://www.lucidchart.com/invitations/accept/fef54faf-50d2-4b94-acea-1c36213cfbe8)
+4.[WireShark](https://wireframepro.mockflow.com/view/M65448d0f1a06643f5c560a413f49a0ee1537916559115)
 
 # 2.0 Introduction
 With the growing use of Cloud systems, there is an increased need to have insight on how these cloud servers are operating. NDetect is designed to give the operator a unique view of the network traffic by presenting it in a circular graph. This allows the user to focus less on the individual packets, and instead visualize trends of connections. 
