@@ -13,7 +13,12 @@
 4. [WireFrame](https://wireframepro.mockflow.com/view/M65448d0f1a06643f5c560a413f49a0ee1537916559115)
 
 # 2.0 Introduction
-With the growing use of Cloud systems, there is an increased need to have insight on how these cloud servers are operating. NDetect is designed to give the operator a unique view of the network traffic by presenting it in a circular graph. This allows the user to focus less on the individual packets, and instead visualize trends of connections. 
+
+## 2.1 Background
+With the growing use of Cloud systems, there is an increased need to have insight on how these cloud servers are operating. IT Admins, Site Reliability Engineers, and Hobbyists alike need tools to provide insight into just how their Windows machines are connecting to the Internet. Our computers are able to handle thousands of simultaneous connections, and sorting through them with tools like Wireshark or Snort can be overwhelming. Shouldn't there be a tool that focuses on the Macro level of network connections?
+
+## 2.2 Our Goal
+Traditional packet capture software is tailored for inspecting packet structure and the data inside. NDetect is designed to give the operator a unique view of the network traffic by presenting it in a circular graph. This allows the user to focus less on the individual packets, and instead visualize trends of connections. NDetect is built on the same powerful WinPCap framework found in Wireshark, but instead focuses on visualization, trends of traffic, and information on the fly.
 
 # 3.0 Description
 ### 3.1 Features
@@ -21,7 +26,10 @@ With the growing use of Cloud systems, there is an increased need to have insigh
 2. Display statistics about the current collection of packets. 
 3. Provide a live stream of the packets being captured. This will show the packet as { Time_Stamp } [Source_IP (Host)]:[Port#] -> [Destination_IP]:[Port]. The {,},:,[, and ] are literals in that display. The source/destination may swap along with the arrow when packets are destined for the host machine.
 4. Display the connections as a graph surrounding the host. This display may be extended to display as other methods.
-
+5. Filter the traffic presented in either Live Stream mode, or Graph Mode.
+6. Set the capture mode as either packets destined for the host machine, or promiscuous mode, which can capture all packets in the air on WiFi. 
+7. Set the number of packets held in memory.
+8. More to come...
 
 ### 3.2 Components of the program
 The application will be a stand-alone executable. The interface of the application will be split between a console window, and the GUI window. 
@@ -39,10 +47,10 @@ The GUI window will be rendered by the GLUT framework. GLUT provides abstract fu
 ### You will need the following libraries in order to use this product.
 1. [WinPCap](https://www.winpcap.org/)
 2. [GLUT Framework](https://www.opengl.org/resources/libraries/glut/glut_downloads.php)
-3. Thread library
+3. C++ 11 Thread library
 
 # 5.0 Timeline
-Timeline uses week count since the start of the semester
+Timeline uses week count since the start of the semester. Subject to change with class progression.
 ### Week 5-6
 1. Ensure prototype is working for all Team Members.
 2. Solidify the features and requirements.
