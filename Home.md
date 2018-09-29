@@ -23,7 +23,7 @@ Traditional packet capture software is tailored for inspecting packet structure 
 # 3.0 Description
 ### 3.1 Features
 1. Capture packets from Network cards on the Host System. 
-2. Set the capture mode as either packets destined for the host machine, or promiscuous mode, which can capture all packets in the air on WiFi.  
+2. Set the capture mode as either packets destined for the host machine, or promiscuous mode, which can capture all packets on the network.  
 3. Display statistics about the current collection of packets.
 4. Provide a live stream of the packets being captured. This will show the packet as { Time_Stamp } [Source_IP (Host)]:[Port#] -> [Destination_IP]:[Port]. The {,},:,[, and ] are literals in that display. The source/destination may swap along with the arrow when packets are destined for the host machine.
 5. Display the connections as a graph surrounding the host. May be extended to other visual forms in the future.
