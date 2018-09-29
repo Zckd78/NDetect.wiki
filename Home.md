@@ -23,12 +23,17 @@ Traditional packet capture software is tailored for inspecting packet structure 
 # 3.0 Description
 ### 3.1 Features
 1. Capture packets from Network cards on the Host System. 
-2. Display statistics about the current collection of packets. 
-3. Provide a live stream of the packets being captured. This will show the packet as { Time_Stamp } [Source_IP (Host)]:[Port#] -> [Destination_IP]:[Port]. The {,},:,[, and ] are literals in that display. The source/destination may swap along with the arrow when packets are destined for the host machine.
-4. Display the connections as a graph surrounding the host. This display may be extended to display as other methods.
-5. Filter the traffic presented in either Live Stream mode, or Graph Mode.
-6. Set the capture mode as either packets destined for the host machine, or promiscuous mode, which can capture all packets in the air on WiFi. 
-7. Set the number of packets held in memory.
+2. Set the capture mode as either packets destined for the host machine, or promiscuous mode, which can capture all packets in the air on WiFi.  
+3. Display statistics about the current collection of packets.
+4. Provide a live stream of the packets being captured. This will show the packet as { Time_Stamp } [Source_IP (Host)]:[Port#] -> [Destination_IP]:[Port]. The {,},:,[, and ] are literals in that display. The source/destination may swap along with the arrow when packets are destined for the host machine.
+5. Display the connections as a graph surrounding the host. May be extended to other visual forms in the future.
+6. Filter the traffic presented in either Live Stream mode, or Graph Mode.
+* By IP Address (To/From)
+* By Protocol (HTTP, UDP, TCP)
+7. Configure various options related to performance, output, and visualization.
+* Set Limit of packets held per session
+* Set the timeout per connection (Drops node from view after x seconds of no packets from that IP)
+* Set the Console Display ( Statistics, Live Packet Feed, Both )
 8. More to come...
 
 ### 3.2 Components of the program
