@@ -3,13 +3,14 @@
 1. [Links to other pages](https://github.com/CSCI150Fall18Team5/NDetect/wiki#10-links)
 2. [Introduction](https://github.com/CSCI150Fall18Team5/NDetect/wiki#20-introduction)
 3. [Description](https://github.com/CSCI150Fall18Team5/NDetect/wiki#30-description)
-4. [Requirements](https://github.com/CSCI150Fall18Team5/NDetect/wiki#40-requirements)
-5. [Timeline](https://github.com/CSCI150Fall18Team5/NDetect/wiki#50-timeline)
+4. [UML Diagram](https://github.com/CSCI150Fall18Team5/NDetect/wiki#40-uml)
+5. [Requirements](https://github.com/CSCI150Fall18Team5/NDetect/wiki#50-requirements)
+6. [Timeline](https://github.com/CSCI150Fall18Team5/NDetect/wiki#60-timeline)
 
 # 1.0 Links
 1. [Roadmap](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Project-Roadmap)
 2. [Getting WinPCap to work with Visual Studio](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Getting-WinPCap-to-work-with-Visual-Studio)
-3. [UML Diagram](https://www.lucidchart.com/invitations/accept/fef54faf-50d2-4b94-acea-1c36213cfbe8)
+3. [UML Diagram (Alpha Version)](https://www.lucidchart.com/invitations/accept/fef54faf-50d2-4b94-acea-1c36213cfbe8)
 4. [WireFrame](https://wireframepro.mockflow.com/view/M65448d0f1a06643f5c560a413f49a0ee1537916559115)
 
 # 2.0 Introduction
@@ -48,13 +49,17 @@ The console will hold the statistics of all data collected through packet captur
 ### 3.2.2 GUI Window
 The GUI window will be rendered by the GLUT framework. GLUT provides abstract functions to access OpenGL features, such as drawing 2D and 3D objects in a window. This will be used to render our 2D graph of connections. With the framework, it's even possible to render the network graph in 3D, so that features such as zooming and panning are supported with fewer lines of code. 
 
-# 4.0 Requirements
+
+# 4.0 UML Diagram
+![UML Diagram](https://github.com/CSCI150Fall18Team5/NDetect/blob/master/NDetect_UML.jpeg)
+
+# 5.0 Requirements
 ### You will need the following libraries in order to use this product.
 1. [WinPCap](https://www.winpcap.org/)
 2. [GLUT Framework](https://www.opengl.org/resources/libraries/glut/glut_downloads.php)
 3. C++ 11 Thread library
 
-# 5.0 Timeline
+# 6.0 Timeline
 Timeline uses week count since the start of the semester. Subject to change with class progression.
 ### Week 5-6
 1. Ensure prototype is working for all Team Members.
@@ -89,6 +94,5 @@ Timeline uses week count since the start of the semester. Subject to change with
 2. Test Test TEST!
 3. Finalize the code, compile for Release. 
 4. Make sure the application can be loaded onto another machine. Make libraries static?
-
 
 
