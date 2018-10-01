@@ -3,7 +3,7 @@
 1. [Links to other pages](https://github.com/CSCI150Fall18Team5/NDetect/wiki#10-links)
 2. [Introduction](https://github.com/CSCI150Fall18Team5/NDetect/wiki#20-introduction)
 3. [Description](https://github.com/CSCI150Fall18Team5/NDetect/wiki#30-description)
-4. [UML Diagram](https://github.com/CSCI150Fall18Team5/NDetect/wiki#40-uml)
+4. [UML Diagram](https://github.com/CSCI150Fall18Team5/NDetect/wiki#40-uml-diagram)
 5. [Requirements](https://github.com/CSCI150Fall18Team5/NDetect/wiki#50-requirements)
 6. [Timeline](https://github.com/CSCI150Fall18Team5/NDetect/wiki#60-timeline)
 
