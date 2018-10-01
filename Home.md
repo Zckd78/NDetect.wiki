@@ -51,7 +51,7 @@ The GUI window will be rendered by the GLUT framework. GLUT provides abstract fu
 
 
 # 4.0 UML Diagram
-![UML Diagram](https://github.com/CSCI150Fall18Team5/NDetect/blob/master/NDetect_UML.jpeg)
+![UML Diagram](https://github.com/CSCI150Fall18Team5/NDetect/blob/master/UML/NDetect_UML.jpeg)
 
 # 5.0 Requirements
 ### You will need the following libraries in order to use this product.
