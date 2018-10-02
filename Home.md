@@ -14,11 +14,13 @@
 4. [WireFrame](https://wireframepro.mockflow.com/view/M65448d0f1a06643f5c560a413f49a0ee1537916559115)
 
 # 2.0 Introduction
+## 2.1 Overview
+This wiki first covers an in-depth description of the aspects of the project's scope. Sections are broken down to better illustrate the purpose and concept behind the application. In the next section requirements are given. This section serves as a reference for the developers to follow during development. Finally, a breakdown of our planned sprints are given, showing the flow of development and testing phases.
 
-## 2.1 Background
+## 2.2 Scope
 With the growing use of Cloud systems, there is an increased need to have insight on how these cloud servers are operating. IT Admins, Site Reliability Engineers, and Hobbyists alike need tools to provide insight into just how their Windows machines are connecting to the Internet. Our computers are able to handle thousands of simultaneous connections, and sorting through them with tools like Wireshark or Snort can be overwhelming. Shouldn't there be a tool that focuses on the Macro level of network connections?
 
-## 2.2 Our Goal
+## 2.3 Our Goal
 Traditional packet capture software is tailored for inspecting packet structure and the data inside. NDetect is designed to give the operator a unique view of the network traffic by presenting it in a circular graph. This allows the user to focus less on the individual packets, and instead visualize trends of connections. NDetect is built on the same powerful WinPCap framework found in Wireshark, but instead focuses on visualization, trends of traffic, and information on the fly.
 
 # 3.0 Description
