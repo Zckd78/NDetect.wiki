@@ -4,7 +4,7 @@
 2. [Introduction](https://github.com/CSCI150Fall18Team5/NDetect/wiki#20-introduction)
 3. [Description](https://github.com/CSCI150Fall18Team5/NDetect/wiki#30-description)
 4. [Diagrams](https://github.com/CSCI150Fall18Team5/NDetect/wiki#40-diagrams)
-5. [Development Requirements](https://github.com/CSCI150Fall18Team5/NDetect/wiki#50-development-requirements)
+5. [Usage Requirements](https://github.com/CSCI150Fall18Team5/NDetect/wiki#50-usage-requirements)
 6. [Timeline](https://github.com/CSCI150Fall18Team5/NDetect/wiki#60-timeline)
 
 # 1.0 Links
@@ -64,7 +64,7 @@ The GUI window will be rendered by the GLUT framework. GLUT provides abstract fu
 ![Wireframe](https://github.com/CSCI150Fall18Team5/NDetect/blob/master/WireFrame/Page_2.png)
 
 
-# 5.0 Development Requirements
+# 5.0 Usage Requirements
 ### You will need the following libraries in order to use this product.
 1. [WinPCap](https://www.winpcap.org/)
 2. [GLUT Framework](https://www.opengl.org/resources/libraries/glut/glut_downloads.php)
