@@ -3,7 +3,7 @@
 1. [Links to other pages](https://github.com/CSCI150Fall18Team5/NDetect/wiki#10-links)
 2. [Introduction](https://github.com/CSCI150Fall18Team5/NDetect/wiki#20-introduction)
 3. [Description](https://github.com/CSCI150Fall18Team5/NDetect/wiki#30-description)
-4. [Diagrams](https://github.com/CSCI150Fall18Team5/NDetect/wiki#40-uml-diagram)
+4. [Diagrams](https://github.com/CSCI150Fall18Team5/NDetect/wiki#40-diagrams)
 5. [Requirements](https://github.com/CSCI150Fall18Team5/NDetect/wiki#50-requirements)
 6. [Timeline](https://github.com/CSCI150Fall18Team5/NDetect/wiki#60-timeline)
 
@@ -58,7 +58,11 @@ The GUI window will be rendered by the GLUT framework. GLUT provides abstract fu
 ![UML Diagram](https://github.com/CSCI150Fall18Team5/NDetect/blob/master/UML/NDetect_UML.jpeg)
 
 ## 4.2 WireFrame
+### 4.2.1 Page 1:
 ![Wireframe](https://github.com/CSCI150Fall18Team5/NDetect/blob/master/WireFrame/Page_1.png)
+### 4.2.2 Page 2:
+![Wireframe](https://github.com/CSCI150Fall18Team5/NDetect/blob/master/WireFrame/Page_2.png)
+
 
 # 5.0 Requirements
 ### You will need the following libraries in order to use this product.
