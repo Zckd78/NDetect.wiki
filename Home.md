@@ -25,19 +25,20 @@ Traditional packet capture software is tailored for inspecting packet structure 
 
 # 3.0 Description
 ### 3.1 Features
-1. Capture packets from Network cards on the Host System. 
-2. Set the capture mode as either packets destined for the host machine, or promiscuous mode, which can capture all packets on the network.  
-3. Display statistics about the current collection of packets.
-4. Provide a live stream of the packets being captured. This will show the packet as { Time_Stamp } [Source_IP (Host)]:[Port#] -> [Destination_IP]:[Port]. The {,},:,[, and ] are literals in that display. The source/destination may swap along with the arrow when packets are destined for the host machine.
-5. Display the connections as a graph surrounding the host. May be extended to other visual forms in the future.
-6. Filter the traffic presented in either Live Stream mode, or Graph Mode.
+1. Select the Network Card Interface to begin capturing.
+2. Capture packets from Network cards on the Host System. 
+3. Set the capture mode as either packets destined for the host machine, or promiscuous mode, which can capture all packets on the network.  
+4. Display statistics about the current collection of packets.
+5. Provide a live stream of the packets being captured. This will show the packet as { Time_Stamp } [Source_IP (Host)]:[Port#] -> [Destination_IP]:[Port]. The {,},:,[, and ] are literals in that display. The source/destination may swap along with the arrow when packets are destined for the host machine.
+6. Display the connections as a graph surrounding the host. May be extended to other visual forms in the future.
+7. Filter the traffic presented in either Live Stream mode, or Graph Mode.
 * By IP Address (To/From)
 * By Protocol (HTTP, UDP, TCP)
-7. Configure various options related to performance, output, and visualization.
+8. Configure various options related to performance, output, and visualization.
 * Set Limit of packets held per session
 * Set the timeout per connection (Drops node from view after x seconds of no packets from that IP)
 * Set the Console Display ( Statistics, Live Packet Feed, Both )
-8. More to come...
+9. More to come...
 
 ### 3.2 Components of the program
 The application will be a stand-alone executable. The interface of the application will be split between a console window, and the GUI window. 
