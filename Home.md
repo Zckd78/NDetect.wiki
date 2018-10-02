@@ -3,7 +3,7 @@
 1. [Links to other pages](https://github.com/CSCI150Fall18Team5/NDetect/wiki#10-links)
 2. [Introduction](https://github.com/CSCI150Fall18Team5/NDetect/wiki#20-introduction)
 3. [Description](https://github.com/CSCI150Fall18Team5/NDetect/wiki#30-description)
-4. [UML Diagram](https://github.com/CSCI150Fall18Team5/NDetect/wiki#40-uml-diagram)
+4. [Diagrams](https://github.com/CSCI150Fall18Team5/NDetect/wiki#40-uml-diagram)
 5. [Requirements](https://github.com/CSCI150Fall18Team5/NDetect/wiki#50-requirements)
 6. [Timeline](https://github.com/CSCI150Fall18Team5/NDetect/wiki#60-timeline)
 
@@ -52,8 +52,13 @@ The console will hold the statistics of all data collected through packet captur
 The GUI window will be rendered by the GLUT framework. GLUT provides abstract functions to access OpenGL features, such as drawing 2D and 3D objects in a window. This will be used to render our 2D graph of connections. With the framework, it's even possible to render the network graph in 3D, so that features such as zooming and panning are supported with fewer lines of code. 
 
 
-# 4.0 UML Diagram
+# 4.0 Diagrams
+
+## 4.1 UML Diagram
 ![UML Diagram](https://github.com/CSCI150Fall18Team5/NDetect/blob/master/UML/NDetect_UML.jpeg)
+
+## 4.2 WireFrame
+![Wireframe](https://github.com/CSCI150Fall18Team5/NDetect/blob/master/WireFrame/Page_1.png)
 
 # 5.0 Requirements
 ### You will need the following libraries in order to use this product.
