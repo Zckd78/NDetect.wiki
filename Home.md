@@ -71,12 +71,6 @@ The GUI window will be rendered by the GLUT framework. GLUT provides abstract fu
 3. [C++ Thread Library](http://www.cplusplus.com/reference/thread/thread/)
 
 # 6.0 Timeline
-<table>
- <tr>
-    <th> Week 5-6</th>
-    <th> 1. Ensure prototype is working for all Team Members.</th>
-  </tr>
-</table>
 Timeline uses week count since the start of the semester. Subject to change with class progression.
 ### Week 5-6
 1. Ensure prototype is working for all Team Members.
