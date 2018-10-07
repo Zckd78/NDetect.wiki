@@ -8,8 +8,8 @@
 6. [Timeline](https://github.com/CSCI150Fall18Team5/NDetect/wiki#60-timeline)
 
 # 1.0 Links
-1. [Roadmap](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Project-Roadmap)
-2. [Getting WinPCap to work with Visual Studio](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Getting-WinPCap-to-work-with-Visual-Studio)
+1. [Getting WinPCap to work with Visual Studio](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Getting-WinPCap-to-work-with-Visual-Studio)
+2. [Project Roadmap](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Project-Roadmap)
 3. [UML Diagram (Alpha Version)](https://www.lucidchart.com/invitations/accept/fef54faf-50d2-4b94-acea-1c36213cfbe8)
 4. [WireFrame](https://wireframepro.mockflow.com/view/M65448d0f1a06643f5c560a413f49a0ee1537916559115)
 
