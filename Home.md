@@ -52,6 +52,108 @@ The console will hold the statistics of all data collected through packet captur
 ### 3.2.2 GUI Window
 The GUI window will be rendered by the GLUT framework. GLUT provides abstract functions to access OpenGL features, such as drawing 2D and 3D objects in a window. This will be used to render our 2D graph of connections. With the framework, it's even possible to render the network graph in 3D, so that features such as zooming and panning are supported with fewer lines of code. 
 
+## 3.3.1 User Interface Requirements
+
+### UIR1
+* Description: Choose the Network Interface
+* Rationale: In order to select specific Wifi or Ethernet connection
+* Dependancy: None
+
+### UIR2
+* Description: Display Statistics about the current capture
+* Rationale: To give the operator useful information about the current connections
+* Dependancy: FR1
+
+### UIR3
+* Description: Provide a live stream view of packets
+* Rationale: To give the operator a quick view of the packets being captured
+* Dependancy: FR1
+
+### UIR3
+* Description: Provide a visual graph of connections
+* Rationale: To display the connections visually by using nodes and connecting lines.
+* Dependancy: FR1
+
+### UIR4
+* Description: Enter the configuration menu
+* Rationale: The operator needs to have a way to change the Capture Engine configuration
+* Dependancy: FR1
+
+### UIR5
+* Description: Connection Statistics display in the console
+* Rationale: The operator needs to view the connection statistics during a capture
+* Dependancy: FR1
+
+### UIR6
+* Description: Live Packet stream displays in the console
+* Rationale: The operator needs a view of the packets on the fly.
+* Dependancy: FR1
+
+### UIR7
+* Description: Combination Connection Statistics/Live Packet stream displays in the console
+* Rationale: The operator needs to view both statistics and smaller view of live packets
+* Dependancy: FR1
+
+## 3.3.2 Functional Requirements
+
+### FR1
+* Description: Start Network Capture Session
+* Rationale: To provide a stream of packets from the Capture engine to provide live stream, statistics, and graph data.
+* Dependancy: UIR1
+
+### FR2
+* Description: Set capture mode
+* Rationale: To determine whether to capture packets to/from the host machine only, or promiscuous mode, which captures all packets intercepted.
+* Dependancy: FR1
+
+### FR3
+* Description: Set a display filter
+* Rationale: To limit the display of packets/connections to those matching the filter criteria.
+* Dependancy: FR1
+
+### FR4
+* Description: Set a display filter by IP Address
+* Rationale: To limit the display of packets to those containing the specific IP Address
+* Dependancy: FR3
+
+### FR5
+* Description: Set a display filter by Protocol
+* Rationale: To limit the display of packets to those of the desired Protocal
+* Dependancy: FR3
+
+### FR6
+* Description: Set the Limit of packets held in a session
+* Rationale: To manage the number of packets held in memory that will be the basis for the network graph.
+* Dependancy: UIR4
+
+### FR7
+* Description: Set a connection timeout
+* Rationale: To configure the time that a connection will stay in view on the graph.
+* Dependancy: UIR4
+
+### FR8
+* Description: Set the console display mode
+* Rationale: To change the mode in which the console displays
+* Dependancy: UIR4
+
+## 3.3.3 Non-Functional Requirements
+
+### NFR1
+* Description: Application needs to capture capture packets from the network interface.
+* Rationale: Program needs to be able to capture packets, WinPCap library provides this interface.
+* Dependancy: None
+
+### NFR2
+* Description: Application needs to display the connection graph.
+* Rationale: Program needs to maintains responsive while packets are captured.
+* Dependancy: None
+
+### NFR3
+* Description: Application captures packets in the background
+* Rationale: Program needs to maintains responsive while packets are captured.
+* Dependancy: None
+
+
 
 # 4.0 Diagrams
 
