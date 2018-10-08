@@ -3,9 +3,10 @@
 1. [Links to other pages](https://github.com/CSCI150Fall18Team5/NDetect/wiki#10-links)
 2. [Introduction](https://github.com/CSCI150Fall18Team5/NDetect/wiki#20-introduction)
 3. [Description](https://github.com/CSCI150Fall18Team5/NDetect/wiki#30-description)
-4. [Diagrams](https://github.com/CSCI150Fall18Team5/NDetect/wiki#40-diagrams)
-5. [Usage Requirements](https://github.com/CSCI150Fall18Team5/NDetect/wiki#50-usage-requirements)
-6. [Timeline](https://github.com/CSCI150Fall18Team5/NDetect/wiki#60-timeline)
+3. [Formal Requirements](https://github.com/CSCI150Fall18Team5/NDetect/wiki#40-formal-requirements)
+4. [Diagrams](https://github.com/CSCI150Fall18Team5/NDetect/wiki#50-diagrams)
+5. [Usage Requirements](https://github.com/CSCI150Fall18Team5/NDetect/wiki#60-usage-requirements)
+6. [Timeline](https://github.com/CSCI150Fall18Team5/NDetect/wiki#70-timeline)
 
 # 1.0 Links
 1. [Getting WinPCap to work with Visual Studio](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Getting-WinPCap-to-work-with-Visual-Studio)
@@ -52,7 +53,8 @@ The console will hold the statistics of all data collected through packet captur
 ### 3.2.2 GUI Window
 The GUI window will be rendered by the GLUT framework. GLUT provides abstract functions to access OpenGL features, such as drawing 2D and 3D objects in a window. This will be used to render our 2D graph of connections. With the framework, it's even possible to render the network graph in 3D, so that features such as zooming and panning are supported with fewer lines of code. 
 
-## 3.3.1 User Interface Requirements
+# 4.0 Formal Requirements
+## 4.1 User Interface Requirements
 
 ### UIR1
 * Description: Choose the Network Interface
@@ -94,7 +96,7 @@ The GUI window will be rendered by the GLUT framework. GLUT provides abstract fu
 * Rationale: The operator needs to view both statistics and smaller view of live packets
 * Dependancy: FR1
 
-## 3.3.2 Functional Requirements
+## 4.2 Functional Requirements
 
 ### FR1
 * Description: Start Network Capture Session
@@ -136,16 +138,16 @@ The GUI window will be rendered by the GLUT framework. GLUT provides abstract fu
 * Rationale: To change the mode in which the console displays
 * Dependancy: UIR4
 
-## 3.3.3 Non-Functional Requirements
+## 4.3 Non-Functional Requirements
 
 ### NFR1
-* Description: Application needs to capture capture packets from the network interface.
-* Rationale: Program needs to be able to capture packets, WinPCap library provides this interface.
+* Description: Application needs to capture capture packets from the network interface. WinPCap library provides this interface.
+* Rationale: Program needs to capture packets.
 * Dependancy: None
 
 ### NFR2
-* Description: Application needs to display the connection graph.
-* Rationale: Program needs to maintains responsive while packets are captured.
+* Description: Application needs to display the connection graph.GLUT will provide this
+* Rationale: Program needs to have a framework for displaying the visual graph. 
 * Dependancy: None
 
 ### NFR3
@@ -154,8 +156,7 @@ The GUI window will be rendered by the GLUT framework. GLUT provides abstract fu
 * Dependancy: None
 
 
-
-# 4.0 Diagrams
+# 5.0 Diagrams
 
 ## 4.1 UML Diagram
 ![UML Diagram](https://github.com/CSCI150Fall18Team5/NDetect/blob/master/UML/NDetect_UML.jpeg)
@@ -167,13 +168,13 @@ The GUI window will be rendered by the GLUT framework. GLUT provides abstract fu
 ![Wireframe](https://github.com/CSCI150Fall18Team5/NDetect/blob/master/WireFrame/Page_2.png)
 
 
-# 5.0 Usage Requirements
+# 6.0 Usage Requirements
 ### You will need the following libraries in order to use this product.
 1. [WinPCap](https://www.winpcap.org/)
 2. [GLUT Framework](https://www.opengl.org/resources/libraries/glut/glut_downloads.php)
 3. [C++ Thread Library](http://www.cplusplus.com/reference/thread/thread/)
 
-# 6.0 Timeline
+# 7.0 Timeline
 Timeline uses week count since the start of the semester. Subject to change with class progression.
 ### Week 5-6
 1. Ensure prototype is working for all Team Members.
