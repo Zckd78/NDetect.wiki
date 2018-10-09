@@ -8,5 +8,5 @@
 2. Go to C++ > General, and add "C:\WinPCap_Dev\WpdPack\Include" folder to "Additional Include Directories"
 3. Under C++ > Preprocessor, add WPCAP and HAVE_REMOTE to that list
 4. Go down to Linker > General , and add "C:\WinPCap_Dev\WpdPack\Lib" to "Additional Include Directories"
-5. In Linker > Input, add the following items: wpcap.lib Packet.lib ws2_32.lib
+5. In Linker > Input, add "wpcap.lib;Packet.lib;ws2_32.lib" to "Additional Dependencies"
 6. Be sure to add `#include <pcap.h>` to your pch.h file.
