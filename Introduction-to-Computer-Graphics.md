@@ -1,1 +1,2 @@
-If you're interested in learning more about the Graphical Engine used in this project, [CSCI 172 - Intro to Computer Graphics.](http://dhanyu.com/csci172/) is offered at CSU Fresno every Fall semester.
+If you're interested in learning more about the Graphical Engine used in this project, CSCI 172 - Intro to Computer Graphics is offered at CSU Fresno every Fall semester. 
+* You can find Lectures and example code at [http://dhanyu.com/csci172/](http://dhanyu.com/csci172/)
