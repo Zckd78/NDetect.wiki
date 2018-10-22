@@ -67,11 +67,6 @@ The GUI window will be rendered by the GLUT framework. GLUT provides abstract fu
 * Dependancy: FR1
 
 ### UIR3
-* Description: Provide a live stream view of packets
-* Rationale: To give the operator a quick view of the packets being captured
-* Dependancy: FR1
-
-### UIR3
 * Description: Provide a visual graph of connections
 * Rationale: To display the connections visually by using nodes and connecting lines.
 * Dependancy: FR1
