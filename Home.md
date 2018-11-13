@@ -11,9 +11,10 @@
 # 1.0 Links
 1. [Getting WinPCap to work with Visual Studio](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Getting-WinPCap-to-work-with-Visual-Studio)
 2. [Including GLUT into the Visual Studio Project](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Including-GLUT-into-the-Visual-Studio-Project)
-3. [Project Roadmap](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Project-Roadmap)
-4. [UML Diagram (Alpha Version)](https://www.lucidchart.com/invitations/accept/fef54faf-50d2-4b94-acea-1c36213cfbe8)
-5. [WireFrame](https://wireframepro.mockflow.com/view/M65448d0f1a06643f5c560a413f49a0ee1537916559115)
+3. [Introduction to Computer Graphics](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Introduction-to-Computer-Graphics)
+4. [Project Roadmap](https://github.com/CSCI150Fall18Team5/NDetect/wiki/Project-Roadmap)
+5. [UML Diagram (Alpha Version)](https://www.lucidchart.com/invitations/accept/fef54faf-50d2-4b94-acea-1c36213cfbe8)
+6. [WireFrame](https://wireframepro.mockflow.com/view/M65448d0f1a06643f5c560a413f49a0ee1537916559115)
 
 # 2.0 Introduction
 ## 2.1 Overview
