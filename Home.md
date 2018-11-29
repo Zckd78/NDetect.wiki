@@ -167,6 +167,8 @@ The GUI window will be rendered by the GLUT framework. GLUT provides abstract fu
 ## 4.3 Class Diagram
 ![Class Diagram](https://github.com/CSCI150Fall18Team5/NDetect/blob/master/ClassDiagram/NDetectClassDiagram.jpeg)
 
+## 4.4 Sequence Diagram 
+![Class Diagram] 
 # 6.0 Usage Requirements
 ### You will need the following libraries in order to use this product.
 1. [WinPCap](https://www.winpcap.org/)
